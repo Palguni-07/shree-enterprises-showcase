@@ -15,6 +15,7 @@ The website delivers a clean, business-oriented look with responsive design and 
 🛠️ **Tech Stack:** HTML, CSS, JavaScript
 🧩 **Role:** Full Website Development
 
+Please do explore the website!
 ---
 
 ## **✨ Key Features**
@@ -42,7 +43,9 @@ The website delivers a clean, business-oriented look with responsive design and 
 
 ## **📸 Screenshots**
 
-*(Add screenshots here once you upload them to GitHub — recommended sections: homepage, products/services, contact page.)*
+<img width="1907" height="888" alt="image" src="https://github.com/user-attachments/assets/a52ce27f-1f90-4a5f-ad38-3877533b408e" />
+
+<img width="1903" height="860" alt="image" src="https://github.com/user-attachments/assets/ba20446f-03a3-48af-a581-927a5844e8a5" />
 
 ---
 
